@@ -1,0 +1,16 @@
+{
+  "name": "assistant-workspace-backup",
+  "version": "0.22.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Encrypted project and assistant-data backup with isolated migration checks",
+  "repository": { "type": "git", "url": "https://github.com/zhing99-hash/probak.git" },
+  "type": "module",
+  "engines": { "node": ">=24.14" },
+  "scripts": {
+    "scan": "node src/cli.js scan",
+    "test": "node --test",
+    "check:publish": "node scripts/check-publication.js --staged",
+    "desktop:build": "scripts\\build-desktop.cmd"
+  }
+}
